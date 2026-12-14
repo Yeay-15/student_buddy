@@ -5,7 +5,7 @@
 # StudyBuddy
 
 **Aplikasi Android offline untuk mencatat jadwal kuliah, tugas, kelompok belajar, dan progres belajar mahasiswa.**
-Semua data tersimpan **di HP** — tanpa server, tanpa internet.
+Semua data tersimpan **di HP** - tanpa server, tanpa internet.
 
 <br>
 
@@ -22,11 +22,32 @@ Semua data tersimpan **di HP** — tanpa server, tanpa internet.
 
 <br>
 
-*Dibuat untuk mahasiswa — fokus pada kemudahan mencatat jadwal, tenggat tugas, dan belajar bersama.*
+[![Unduh APK](https://img.shields.io/badge/UNDUH-APK%20v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Yeay-15/student_buddy/releases/download/v1.0.0/StudentBuddy-v1.0.0.apk)
+
+<br>
+
+*Dibuat untuk mahasiswa - fokus pada kemudahan mencatat jadwal, tenggat tugas, dan belajar bersama.*
 
 </div>
 
 ---
+
+## 📥 Unduh Aplikasi
+
+Mau langsung mencoba tanpa membangun dari kode? Unduh APK siap pakai:
+
+**👉 [StudentBuddy-v1.0.0.apk](https://github.com/Yeay-15/student_buddy/releases/download/v1.0.0/StudentBuddy-v1.0.0.apk)**
+
+Daftar rilis lengkap ada di halaman [Releases](https://github.com/Yeay-15/student_buddy/releases).
+
+**Cara memasang:**
+
+1. Unduh file APK di atas langsung dari HP Android.
+2. Buka file yang sudah diunduh.
+3. Jika diminta, izinkan **"Instal dari sumber tidak dikenal"** untuk browser atau pengelola file yang kamu pakai.
+4. Ketuk **Instal**, lalu buka aplikasi **StudyBuddy**.
+
+> Aplikasi ini masih tahap beta, jadi kamu mungkin menemukan bug. Laporan bisa dikirim lewat tab [Issues](https://github.com/Yeay-15/student_buddy/issues).
 
 ## ✨ Fitur
 
@@ -47,6 +68,8 @@ Semua data tersimpan **di HP** — tanpa server, tanpa internet.
 - `flutter_launcher_icons` untuk ikon aplikasi
 
 ## 🚀 Cara menjalankan project
+
+> Bagian ini untuk developer yang ingin menjalankan atau mengembangkan kodenya. Kalau hanya ingin memakai aplikasi, cukup [unduh APK](#-unduh-aplikasi).
 
 ### 1. Siapkan alat
 
@@ -137,7 +160,7 @@ assets/
 - Data tersimpan di perangkat. Ganti HP atau hapus data aplikasi berarti mulai dari nol.
 - Kata sandi disimpan lokal tanpa hash, jadi cukup untuk demo dan pengujian saja.
 - Saklar notifikasi baru tersimpan sebagai pengaturan. Pengingat sungguhan belum ada.
-- Folder `build/`, `.dart_tool/`, dan berkas APK tidak ikut di Git (lihat `.gitignore`).
+- Folder `build/`, `.dart_tool/`, dan berkas APK tidak ikut di Git (lihat `.gitignore`). APK rilis dibagikan lewat halaman [Releases](https://github.com/Yeay-15/student_buddy/releases).
 
 ## 🛠️ Masalah umum
 
@@ -147,3 +170,4 @@ assets/
 | Perangkat tidak terdeteksi | Aktifkan USB debugging, atau jalankan `flutter doctor` |
 | Error lisensi Android | Jalankan `flutter doctor --android-licenses` |
 | Error aneh setelah ganti branch | Jalankan `flutter clean` lalu `flutter pub get` |
+| APK tidak bisa dipasang | Pastikan "Instal dari sumber tidak dikenal" sudah diizinkan, dan file APK terunduh utuh |
